@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Binarios da Samsung: gerados por tools/extract-stock.py
+/prebuilt/*
+!/prebuilt/.gitkeep

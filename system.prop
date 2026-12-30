@@ -1,0 +1,11 @@
+# USB
+ro.adb.secure=0
+ro.boot.usbcontroller=13600000.dwc3
+sys.usb.configfs=1
+sys.usb.controller=13600000.dwc3
+persist.sys.usb.config=mtp,adb
+
+# Plataforma
+ro.boot.dynamic_partitions=true
+ro.build.ab_update=false
+ro.sf.lcd_density=450
